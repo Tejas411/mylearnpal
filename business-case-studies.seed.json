@@ -1,0 +1,183 @@
+{
+  "format": "learning-hub-path/v1",
+  "path": {
+    "title": "Business case studies",
+    "description": "How large and small businesses actually work: business models, unit economics and the key insight behind each. Indian, global and small local businesses."
+  },
+  "sections": [
+    {
+      "title": "How to read a business",
+      "goal": "Tools to apply to every case: who pays, for what, at what cost, and why it is hard to copy.",
+      "items": [
+        {
+          "title": "Strategyzer, the Business Model Canvas (free PDF)",
+          "url": "https://www.strategyzer.com/canvas/business-model-canvas",
+          "kind": "pdf",
+          "minutes": 30
+        },
+        {
+          "title": "Ben Thompson, Aggregation Theory (Stratechery)",
+          "url": "https://stratechery.com/aggregation-theory/",
+          "kind": "article",
+          "minutes": 45
+        },
+        {
+          "title": "After each case, write a one-page breakdown: customer, value proposition, how it makes money, unit economics, moat, key insight",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Indian companies",
+      "goal": "How India's large companies make money, and the insights behind them.",
+      "items": [
+        {
+          "title": "Think School: browse the channel and pick one case a week (start with DMart, Zerodha and Asian Paints)",
+          "url": "https://www.youtube.com/@ThinkSchool",
+          "kind": "video",
+          "minutes": 60
+        },
+        {
+          "title": "Think School: how Voltas became India's AC market leader",
+          "url": "https://youtu.be/kotO3sUv-xo",
+          "kind": "video",
+          "minutes": 20
+        },
+        {
+          "title": "Zerodha Z-Connect: Nithin Kamath's posts on flat-fee pricing and staying bootstrapped",
+          "url": "https://zerodha.com/z-connect/author/nithin-kamath",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Eternal (Zomato): Deepinder Goyal's letter on becoming Eternal",
+          "url": "https://eternal.com/letter",
+          "kind": "article",
+          "minutes": 15
+        },
+        {
+          "title": "Eternal investor relations: read the latest quarterly shareholders' letter",
+          "url": "https://www.eternal.com/investor-relations/",
+          "kind": "pdf",
+          "minutes": 60
+        },
+        {
+          "title": "DMart (Avenue Supermarts) investor relations: the latest annual report and investor call",
+          "url": "https://www.dmartindia.com/investor-relationship",
+          "kind": "pdf",
+          "minutes": 90
+        },
+        {
+          "title": "Big Billion Startup: The Untold Flipkart Story, Mihir Dalal",
+          "url": null,
+          "kind": "book",
+          "minutes": 420
+        },
+        {
+          "title": "The Neon Show: Indian founders and investors on how they built their companies",
+          "url": "https://www.youtube.com/@TheNeonShoww",
+          "kind": "podcast",
+          "minutes": 60
+        },
+        {
+          "title": "Compare DMart and Blinkit: how each makes money on groceries, and which costs each is built to avoid",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "title": "Global companies",
+      "goal": "Classic global playbooks: flywheels, long-term thinking, platforms.",
+      "items": [
+        {
+          "title": "Acquired: Costco",
+          "url": "https://www.acquired.fm/episodes/costco",
+          "kind": "podcast",
+          "minutes": 180
+        },
+        {
+          "title": "Acquired: Amazon.com",
+          "url": "https://acquired.fm/episodes/amazon-com",
+          "kind": "podcast",
+          "minutes": 250
+        },
+        {
+          "title": "Acquired: Amazon Web Services",
+          "url": "https://acquired.fm/episodes/amazon-web-services",
+          "kind": "podcast",
+          "minutes": 165
+        },
+        {
+          "title": "Amazon's original 1997 letter to shareholders",
+          "url": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+          "kind": "article",
+          "minutes": 20
+        },
+        {
+          "title": "Gibson Biddle: Netflix product strategy, a 2020 case study",
+          "url": "https://productled.com/netflixs-2020-product-strategy/",
+          "kind": "article",
+          "minutes": 25
+        },
+        {
+          "title": "The Everything Store, Brad Stone",
+          "url": null,
+          "kind": "book",
+          "minutes": 480
+        },
+        {
+          "title": "Draw the Costco and Amazon flywheels side by side, and note one thing each company refuses to do",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "title": "Small and local businesses",
+      "goal": "How kiranas, D2C brands and local services survive on thin margins.",
+      "items": [
+        {
+          "title": "Think School: the Lijjat Papad case study",
+          "url": "https://youtu.be/EdpoEmifW7M",
+          "kind": "video",
+          "minutes": 25
+        },
+        {
+          "title": "My First Million: business ideas and small-business breakdowns",
+          "url": "https://mfmpod.com",
+          "kind": "podcast",
+          "minutes": 60
+        },
+        {
+          "title": "The E-Myth Revisited, Michael Gerber",
+          "url": null,
+          "kind": "book",
+          "minutes": 300
+        },
+        {
+          "title": "Interview a local business owner (kirana, salon, tiffin service) for 30 minutes on daily sales, margins, credit given and what they would automate. Write it up on the canvas",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Pick one Indian D2C brand and estimate its unit economics per order: price, product cost, shipping, ad cost, returns",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        },
+        {
+          "title": "Post a weekly \"business model of the week\" on LinkedIn from your case breakdowns, for 6 weeks",
+          "url": null,
+          "kind": "project",
+          "minutes": 180
+        }
+      ]
+    }
+  ]
+}

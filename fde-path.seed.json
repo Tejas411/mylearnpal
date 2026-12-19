@@ -1,0 +1,561 @@
+{
+  "format": "learning-hub-path/v1",
+  "path": {
+    "title": "Forward Deployed AI Engineer",
+    "description": "12 weeks at about 10 hours a week: foundations, agents in production, then infra and a real customer engagement. Source: https://claude.ai/artifact/Jai5oZpyn5GE1EAgpigtcA"
+  },
+  "sections": [
+    {
+      "title": "Week 1: Claude API primitives and your dev setup",
+      "goal": "Call Claude from code and understand tokens, context windows, cost and structured output.",
+      "phase": "Phase 1 · Foundations",
+      "items": [
+        {
+          "title": "Karpathy, \"Deep Dive into LLMs like ChatGPT\" (first 90 minutes: tokens, pretraining, hallucinations)",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "kind": "video",
+          "minutes": 120
+        },
+        {
+          "title": "Anthropic Academy: \"Building with the Claude API\", the first modules",
+          "url": "https://anthropic.skilljar.com/",
+          "kind": "course",
+          "minutes": 120
+        },
+        {
+          "title": "anthropics/courses: the API fundamentals notebooks",
+          "url": "https://github.com/anthropics/courses",
+          "kind": "course",
+          "minutes": 60
+        },
+        {
+          "title": "Set up: uv, Node 22, a GitHub repo called fde-lab, the API key in .env, and Claude Code installed via its quickstart",
+          "url": "https://code.claude.com/docs/en/quickstart",
+          "kind": "assignment",
+          "minutes": 60
+        },
+        {
+          "title": "Write a 60-line Python CLI that calls the Messages API with a system prompt and streaming, and logs input tokens, output tokens and cost for every call",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        },
+        {
+          "title": "Extract {name, phone, product, budget, language} from 20 messy Hinglish WhatsApp-style SMB enquiries using a JSON schema with tool use. Record every failure",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Claude docs: Prompt engineering overview and Structured outputs",
+          "url": "https://platform.claude.com/docs",
+          "kind": "article",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Week 2: Prompting, and shipping Project 1",
+      "goal": "Ship your first deployed AI app with a real front end and back end.",
+      "phase": "Phase 1 · Foundations",
+      "items": [
+        {
+          "title": "anthropics/courses: Prompt engineering interactive tutorial, chapters 1 to 9",
+          "url": "https://github.com/anthropics/courses",
+          "kind": "course",
+          "minutes": 180
+        },
+        {
+          "title": "Claude Cookbooks: skim the classification and tool_use folders",
+          "url": "https://github.com/anthropics/claude-cookbooks",
+          "kind": "repo",
+          "minutes": 30
+        },
+        {
+          "title": "FastAPI tutorial: First steps up to Request body",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Next.js Learn: chapters 1 to 4",
+          "url": "https://nextjs.org/learn",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Project 1, SMB Lead Desk: paste or forward an enquiry and get back a structured lead plus a suggested reply in the customer's language. FastAPI and Next.js, deployed on Render or Railway with Vercel",
+          "url": null,
+          "kind": "project",
+          "minutes": 240
+        },
+        {
+          "title": "Write the README: architecture sketch, cost per 100 leads, and 3 failure cases with what you changed",
+          "url": null,
+          "kind": "project",
+          "minutes": 30
+        },
+        {
+          "title": "The Twelve-Factor App: the Config, Logs and Dev/prod parity sections",
+          "url": "https://12factor.net",
+          "kind": "article",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Week 3: Retrieval and context engineering",
+      "goal": "Ground answers in a customer's own documents, and measure retrieval quality before you trust it.",
+      "phase": "Phase 1 · Foundations",
+      "items": [
+        {
+          "title": "Anthropic engineering: \"Effective context engineering for AI agents\"",
+          "url": "https://www.anthropic.com/engineering",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Anthropic: \"Introducing Contextual Retrieval\" (search the engineering blog)",
+          "url": "https://www.anthropic.com/engineering",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Claude Cookbooks: the capabilities/retrieval_augmented_generation notebook",
+          "url": "https://github.com/anthropics/claude-cookbooks",
+          "kind": "course",
+          "minutes": 90
+        },
+        {
+          "title": "The pgvector README: indexes, distance operators, HNSW versus IVFFlat",
+          "url": "https://github.com/pgvector/pgvector",
+          "kind": "repo",
+          "minutes": 30
+        },
+        {
+          "title": "Ingest 50 college pages and PDFs (fees, cutoffs, placements) into Postgres with pgvector. Compare two chunk sizes",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 180
+        },
+        {
+          "title": "Add hybrid search (BM25 plus vectors) and a reranker. Measure recall@5 on 30 questions you wrote yourself",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 180
+        },
+        {
+          "title": "One RAG-in-production talk from the AI Engineer channel",
+          "url": "https://www.youtube.com/@aiDotEngineer",
+          "kind": "video",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "title": "Week 4: Evals, and shipping Project 2",
+      "goal": "This is the highest-leverage week. Evals are how an FDE proves an AI system works to a customer.",
+      "phase": "Phase 1 · Foundations",
+      "items": [
+        {
+          "title": "Hamel Husain, \"Your AI Product Needs Evals\"",
+          "url": "https://hamel.dev/blog/posts/evals/",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Lenny's Podcast with Hamel Husain and Shreya Shankar on AI evals",
+          "url": "https://www.lennysnewsletter.com/p/hamel-husain-shreya-shankar",
+          "kind": "video",
+          "minutes": 90
+        },
+        {
+          "title": "anthropics/courses: Prompt evaluations",
+          "url": "https://github.com/anthropics/courses",
+          "kind": "course",
+          "minutes": 90
+        },
+        {
+          "title": "promptfoo: getting started",
+          "url": "https://github.com/promptfoo/promptfoo",
+          "kind": "repo",
+          "minutes": 30
+        },
+        {
+          "title": "Error analysis: read 50 traces from your RAG bot and build a failure taxonomy (first label freely, then group the labels into categories)",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        },
+        {
+          "title": "Project 2, Admissions Copilot: college Q&A with citations that declines when unsure. Eval suite: 50 golden questions plus an LLM judge that agrees with your own labels at least 85% of the time. Evals run in GitHub Actions on every PR",
+          "url": null,
+          "kind": "project",
+          "minutes": 240
+        },
+        {
+          "title": "One-page eval report: pass rate, top 3 failure modes, and the fix for each",
+          "url": null,
+          "kind": "project",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Week 5: Tool use and the agent loop from scratch",
+      "goal": "Know exactly what an agent does, so no framework is a black box to you.",
+      "phase": "Phase 2 · Agents in production",
+      "items": [
+        {
+          "title": "Anthropic, \"Building effective agents\"",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Anthropic engineering: \"Writing effective tools for agents\"",
+          "url": "https://www.anthropic.com/engineering",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Claude Cookbooks: tool_use/customer_service_agent and the agents folder",
+          "url": "https://github.com/anthropics/claude-cookbooks",
+          "kind": "course",
+          "minutes": 90
+        },
+        {
+          "title": "Hand-write the agent loop: keep calling while stop_reason is tool_use, with 4 tools, a step limit, retries and a trace log. No framework",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 180
+        },
+        {
+          "title": "Implement 3 patterns from the post on a ticket dataset: prompt chaining, routing, and evaluator-optimizer. Compare quality and cost",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 180
+        },
+        {
+          "title": "Simon Willison on prompt injection and the \"lethal trifecta\"",
+          "url": "https://simonwillison.net/tags/prompt-injection/",
+          "kind": "article",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "title": "Week 6: MCP, and shipping Project 3",
+      "goal": "Connect agents to a customer's systems through a standard interface. This is the core of FDE work.",
+      "phase": "Phase 2 · Agents in production",
+      "items": [
+        {
+          "title": "Anthropic Academy: Introduction to Model Context Protocol",
+          "url": "https://anthropic.skilljar.com/",
+          "kind": "course",
+          "minutes": 120
+        },
+        {
+          "title": "modelcontextprotocol.io: build a server quickstart",
+          "url": "https://modelcontextprotocol.io",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "modelcontextprotocol/servers: read 2 reference servers line by line",
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "kind": "repo",
+          "minutes": 60
+        },
+        {
+          "title": "Build an MCP server called ticketdb with tools get_ticket, get_customer_txns and issue_refund (approval required), plus resources. Test it in MCP Inspector and Claude Desktop",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 150
+        },
+        {
+          "title": "Project 3, Support Ops Agent for a fintech: triages UPI-failure and refund tickets, checks policy, drafts the reply and proposes a refund. Includes a human approval screen and an audit log",
+          "url": null,
+          "kind": "project",
+          "minutes": 210
+        },
+        {
+          "title": "3-minute demo video, plus a README with a threat model",
+          "url": null,
+          "kind": "project",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Week 7: Claude Agent SDK, and Claude Code as a platform",
+      "goal": "Build on the same agent harness that powers Claude Code: subagents, hooks, permissions and skills.",
+      "phase": "Phase 2 · Agents in production",
+      "items": [
+        {
+          "title": "Agent SDK overview and quickstart",
+          "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Browse anthropics/claude-agent-sdk-demos and run one demo",
+          "url": "https://github.com/anthropics/claude-agent-sdk-demos",
+          "kind": "repo",
+          "minutes": 60
+        },
+        {
+          "title": "Anthropic Academy: Claude Code in Action, and Introduction to Agent Skills",
+          "url": "https://anthropic.skilljar.com/",
+          "kind": "course",
+          "minutes": 120
+        },
+        {
+          "title": "Anthropic, \"How we built our multi-agent research system\"",
+          "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Rebuild Project 3 on the Agent SDK with subagents for triage, policy and drafting, hooks for the audit log, and permissions on the refund tool. Compare lines of code, latency and cost with your hand-written version",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 240
+        },
+        {
+          "title": "Write a CLAUDE.md and 2 skills for your repo (a test runner and an eval runner). Then ship one feature using plan mode, reviewing every diff",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        }
+      ]
+    },
+    {
+      "title": "Week 8: Production: observability, cost and safety",
+      "goal": "Make it something a customer's security team would sign off on.",
+      "phase": "Phase 2 · Agents in production",
+      "items": [
+        {
+          "title": "OWASP Top 10 for LLM applications",
+          "url": "https://genai.owasp.org/llm-top-10/",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Langfuse docs: the tracing quickstart (open source, can be self-hosted)",
+          "url": "https://langfuse.com/docs",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Claude docs: prompt caching, the Message Batches API, rate limits",
+          "url": "https://platform.claude.com/docs",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Eugene Yan, \"Patterns for building LLM-based systems and products\"",
+          "url": "https://eugeneyan.com/writing/llm-patterns/",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Add tracing to Projects 2 and 3, with a dashboard of p50 and p95 latency, cost per request and error rate",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Add prompt caching and model routing (a small model for triage, a larger one for drafting). Show the cost before and after",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        },
+        {
+          "title": "Red-team Project 3 with 25 injection attempts, including ones hidden in ticket bodies. Fix what gets through and add every attempt to the eval suite",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        },
+        {
+          "title": "Project 4, Production readiness review for Project 3: SLOs, failure modes, rollback plan and an on-call runbook",
+          "url": null,
+          "kind": "project",
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "title": "Week 9: How models run on hardware",
+      "goal": "Understand GPUs, memory and latency well enough to size a deployment on a whiteboard.",
+      "phase": "Phase 3 · Infra and field work",
+      "items": [
+        {
+          "title": "Karpathy, \"Let's build GPT: from scratch, in code, spelled out\"",
+          "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+          "kind": "video",
+          "minutes": 120
+        },
+        {
+          "title": "3Blue1Brown neural networks series: the transformer and attention chapters",
+          "url": "https://www.youtube.com/@3blue1brown",
+          "kind": "video",
+          "minutes": 60
+        },
+        {
+          "title": "Modal GPU Glossary: the Device Hardware and Performance sections",
+          "url": "https://modal.com/gpu-glossary",
+          "kind": "article",
+          "minutes": 90
+        },
+        {
+          "title": "Hugging Face: Optimizing inference (KV cache, quantization, speculative decoding)",
+          "url": "https://huggingface.co/docs/transformers/llm_optims",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Run a 3B to 8B model locally with Ollama. Measure tokens per second and memory use at 4-bit and 8-bit",
+          "url": "https://github.com/ollama/ollama",
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Napkin math sheet: VRAM for the weights plus the KV cache of an 8B model at FP16 and INT4 with 8k context, and how many concurrent users fit on a 24 GB L4 versus an 80 GB A100",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "title": "Week 10: Serving open models, and shipping Project 5",
+      "goal": "Deploy models yourself, for customers who can't send data to an outside API.",
+      "phase": "Phase 3 · Infra and field work",
+      "items": [
+        {
+          "title": "vLLM docs: the quickstart and the OpenAI-compatible server",
+          "url": "https://docs.vllm.ai",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Rent a GPU (Modal credits, RunPod or Colab) and run vllm serve with a Qwen or Llama instruct model",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Load-test at 1, 8 and 32 concurrent requests. Record throughput, time to first token and p95, then explain continuous batching in your notes",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Project 5, Hybrid router: Project 1's lead extraction runs on your self-hosted model and falls back to Claude when confidence is low. Evaluate both on the same golden set and make a table of cost per 1,000 leads",
+          "url": null,
+          "kind": "project",
+          "minutes": 240
+        },
+        {
+          "title": "llama.cpp README: GGUF and CPU inference, for on-prem and edge customers",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "kind": "repo",
+          "minutes": 30
+        },
+        {
+          "title": "Optional: Stanford CS336 lectures on inference and systems",
+          "url": "https://stanford-cs336.github.io",
+          "kind": "article",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "title": "Week 11: The FDE craft: from discovery to design",
+      "goal": "Practise the half of the job that isn't code: scoping, constraints and earning trust.",
+      "phase": "Phase 3 · Infra and field work",
+      "items": [
+        {
+          "title": "An Anthropic FDE job description. Map each requirement to evidence from your projects",
+          "url": "https://www.anthropic.com/careers/jobs/4985877008",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "chiphuyen/aie-book: the case studies and resources files",
+          "url": "https://github.com/chiphuyen/aie-book",
+          "kind": "repo",
+          "minutes": 60
+        },
+        {
+          "title": "System Design Primer: scalability, caching, queues",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "kind": "repo",
+          "minutes": 90
+        },
+        {
+          "title": "Run a 45-minute discovery interview with a real Indian SMB. Write up the problem, the current workflow, a success metric, and data constraints (personal data, DPDP Act)",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Write a solution design doc of no more than 2 pages: architecture; whether to use Claude, an open model or a plain workflow; eval plan; rollout; risks",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Project 6, capstone, part 1: build the skeleton against the customer's real tools (Sheets, WhatsApp Business or their CRM, via API or MCP)",
+          "url": null,
+          "kind": "project",
+          "minutes": 180
+        }
+      ]
+    },
+    {
+      "title": "Week 12: Capstone, portfolio and interviews",
+      "goal": "Leave with evidence: a customer-used system, a portfolio and interview reps.",
+      "phase": "Phase 3 · Infra and field work",
+      "items": [
+        {
+          "title": "Project 6, capstone, part 2: ship it end to end with evals, tracing and guardrails, and get the customer to use it for a week",
+          "url": null,
+          "kind": "project",
+          "minutes": 240
+        },
+        {
+          "title": "Handover runbook, a 5-minute demo video, and before-and-after metrics",
+          "url": null,
+          "kind": "project",
+          "minutes": 60
+        },
+        {
+          "title": "Portfolio site: 6 projects, each written up as problem, design, evals and results",
+          "url": null,
+          "kind": "project",
+          "minutes": 90
+        },
+        {
+          "title": "Mock FDE interviews: system design for a Claude agent deployed at a bank, a live debugging session, and a customer role-play (have Claude play the difficult customer)",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Post 2 build-in-public write-ups on LinkedIn or X",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 30
+        },
+        {
+          "title": "Shortlist 15 FDE and applied-AI roles (labs, Indian AI startups, enterprise AI teams) and tailor your CV to each one",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 60
+        }
+      ]
+    }
+  ]
+}

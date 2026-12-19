@@ -1,0 +1,225 @@
+{
+  "format": "learning-hub-path/v1",
+  "path": {
+    "title": "Product skills",
+    "description": "An ongoing library of product management learning from industry experts, organised by skill area. No weeks: pick the area you need most."
+  },
+  "sections": [
+    {
+      "title": "Discovery and customer research",
+      "goal": "Find out what customers need before building anything.",
+      "items": [
+        {
+          "title": "Lenny's Podcast: Teresa Torres on interviewing customers and the opportunity solution tree",
+          "url": "https://www.lennysnewsletter.com/p/teresa-torres-on-how-to-interview",
+          "kind": "podcast",
+          "minutes": 50
+        },
+        {
+          "title": "Continuous Discovery Habits, Teresa Torres",
+          "url": null,
+          "kind": "book",
+          "minutes": 360
+        },
+        {
+          "title": "The Mom Test, Rob Fitzpatrick",
+          "url": null,
+          "kind": "book",
+          "minutes": 180
+        },
+        {
+          "title": "Run 5 customer interviews for a Gotez prospect using The Mom Test rules, then build an opportunity solution tree from them",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 240
+        }
+      ]
+    },
+    {
+      "title": "Product strategy",
+      "goal": "Explain how your product will win, in hard-to-copy ways that also make money.",
+      "items": [
+        {
+          "title": "Lenny's Podcast: Shreyas Doshi on pre-mortems, the LNO framework and the three levels of product work",
+          "url": "https://www.lennysnewsletter.com/p/episode-3-shreyas-doshi",
+          "kind": "podcast",
+          "minutes": 77
+        },
+        {
+          "title": "Lenny's Podcast: Gibson Biddle on the DHM strategy model and Netflix strategy case studies",
+          "url": "https://www.lennysnewsletter.com/p/gibson-biddle",
+          "kind": "podcast",
+          "minutes": 60
+        },
+        {
+          "title": "Gibson Biddle, \"How to Define Your Product Strategy\" (pinned on his Medium)",
+          "url": "https://gibsonbiddle.medium.com/",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "Good Strategy Bad Strategy, Richard Rumelt",
+          "url": null,
+          "kind": "book",
+          "minutes": 420
+        },
+        {
+          "title": "Write a one-page strategy for an app you use daily, using DHM: how it delights, what is hard to copy, how it improves margin",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        },
+        {
+          "title": "Publish a 4-part teardown series of Indian consumer apps on LinkedIn",
+          "url": null,
+          "kind": "project",
+          "minutes": 240
+        }
+      ]
+    },
+    {
+      "title": "Metrics and analytics",
+      "goal": "Pick the metrics that show customer value and the inputs a team can move.",
+      "items": [
+        {
+          "title": "Amplitude, The North Star Playbook (free online)",
+          "url": "https://amplitude.com/books/north-star",
+          "kind": "article",
+          "minutes": 120
+        },
+        {
+          "title": "Lean Analytics, Alistair Croll and Benjamin Yoskovitz",
+          "url": null,
+          "kind": "book",
+          "minutes": 300
+        },
+        {
+          "title": "Build a metrics tree for a product you know: one North Star, 3 to 5 input metrics, one guardrail metric",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        }
+      ]
+    },
+    {
+      "title": "Execution and shipping",
+      "goal": "Shape work, write it down clearly, and ship in fixed cycles.",
+      "items": [
+        {
+          "title": "Shape Up, Ryan Singer (free online book from Basecamp)",
+          "url": "https://basecamp.com/shapeup",
+          "kind": "book",
+          "minutes": 300
+        },
+        {
+          "title": "Inspired, Marty Cagan",
+          "url": null,
+          "kind": "book",
+          "minutes": 420
+        },
+        {
+          "title": "Working Backwards, Colin Bryar and Bill Carr",
+          "url": null,
+          "kind": "book",
+          "minutes": 420
+        },
+        {
+          "title": "Marty Cagan's articles at SVPG",
+          "url": "https://www.svpg.com/",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Write an Amazon-style PR/FAQ for a feature you would ship next quarter",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "title": "Growth",
+      "goal": "See why some products grow on their own and others stall.",
+      "items": [
+        {
+          "title": "Brian Balfour, \"The Four Fits for $100M+ Growth\"",
+          "url": "https://brianbalfour.com/four-fits-growth-framework",
+          "kind": "article",
+          "minutes": 60
+        },
+        {
+          "title": "Brian Balfour, \"The Four Fits: A Growth Framework for the AI Era\"",
+          "url": "https://blog.brianbalfour.com/p/the-four-fits-a-growth-framework",
+          "kind": "article",
+          "minutes": 30
+        },
+        {
+          "title": "The Cold Start Problem, Andrew Chen",
+          "url": null,
+          "kind": "book",
+          "minutes": 360
+        },
+        {
+          "title": "Diagnose one Indian consumer app with the Four Fits and name its weakest fit",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 90
+        }
+      ]
+    },
+    {
+      "title": "AI product management",
+      "goal": "Build AI products with evals at the core, the skill AI PM roles now ask for.",
+      "items": [
+        {
+          "title": "Lenny's Podcast: Kevin Weil (OpenAI CPO) on how AI changes PM skills, moats and evals",
+          "url": "https://www.lennysnewsletter.com/p/kevin-weil",
+          "kind": "podcast",
+          "minutes": 92
+        },
+        {
+          "title": "Lenny's Podcast: Hamel Husain and Shreya Shankar on AI evals (also in the FDE path)",
+          "url": "https://www.lennysnewsletter.com/p/hamel-husain-shreya-shankar",
+          "kind": "podcast",
+          "minutes": 106
+        },
+        {
+          "title": "Write an AI PRD for one FDE project, with an eval plan and a failure taxonomy",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 120
+        }
+      ]
+    },
+    {
+      "title": "Leadership and career",
+      "goal": "Lead through others and manage your own energy and growth.",
+      "items": [
+        {
+          "title": "Lenny's Podcast live: 4 questions Shreyas Doshi wishes he'd asked himself sooner",
+          "url": "https://www.lennysnewsletter.com/p/shreyas-doshi",
+          "kind": "podcast",
+          "minutes": 46
+        },
+        {
+          "title": "High Output Management, Andrew Grove",
+          "url": null,
+          "kind": "book",
+          "minutes": 360
+        },
+        {
+          "title": "The Making of a Manager, Julie Zhuo",
+          "url": null,
+          "kind": "book",
+          "minutes": 300
+        },
+        {
+          "title": "Write your own \"how to work with me\" guide and share it with your team",
+          "url": null,
+          "kind": "assignment",
+          "minutes": 60
+        }
+      ]
+    }
+  ]
+}
